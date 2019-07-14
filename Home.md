@@ -29,16 +29,18 @@ This extension provides documentation on how Project Lombok interacts with JEE a
 * When your JEE application uses Project Lombok' annotation, and you want to analyze the application with good results.        
 
 How can one notice such a configuration is required ?     
-* When the architecture review revealed that the application acquire data from an JMS queue.    
-* When some message are listed in JEE Analyzer log , as follow :    
+* When the Java application's survey lists `Project Lombok` in libraries used.    
+* When the Maven project file lists `lombok`as dependency.    
+* When some message are listed in JEE Analyzer log (JEE Analyzer v1.0.x), as follow :    
  
+TOBE
   
 
 **List of supported libraries for the last release :    
 
 | Library name             | version                                   | promoted in AIP since V. |
 | -------------------------|:----------------------------------------- |:------------------------ |
-| Project Lombok           | XXXXX                                     | not yet                  |
+| Project Lombok           | All verisons from v0.8.1 to v1.18.8       | not planned              |
 
 
 
