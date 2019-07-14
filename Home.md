@@ -36,11 +36,11 @@ How can one notice such a configuration is required ?
 TOBE
   
 
-**List of supported libraries for the last release :    
+**Supported versions of Project Lombok, for the last release of extension:    
 
 | Library name             | version                                   | promoted in AIP since V. |
 | -------------------------|:----------------------------------------- |:------------------------ |
-| Project Lombok           | All verisons from v0.8.1 to v1.18.8       | not planned              |
+| Project Lombok           | All versions from **v0.8.1** to **v1.18.8**| not planned              |
 
 
 
